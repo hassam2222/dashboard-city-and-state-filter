@@ -1,0 +1,44 @@
+<odoo>
+    <data>
+        <record id="view_city_form" model="ir.ui.view">
+            <field name="name">res.city.form</field>
+            <field name="model">res.city</field>
+            <field name="arch" type="xml">
+                <form>
+                    <sheet>
+                        <group>
+                            <field name="name" string="City Name"/>
+                            <field name="country_id" string="Country"/>
+                        </group>
+                    </sheet>
+                </form>
+            </field>
+        </record>
+
+        <record id="view_city_tree" model="ir.ui.view">
+            <field name="name">res.city.tree</field>
+            <field name="model">res.city</field>
+            <field name="arch" type="xml">
+                <tree>
+                    <field name="name" string="Cities"/>
+                </tree>
+            </field>
+        </record>
+
+        <record id="action_city" model="ir.actions.act_window">
+            <field name="name">Cities</field>
+            <field name="res_model">res.city</field>
+            <field name="view_mode">tree,form</field>
+        </record>
+
+        <menuitem id="menu_root_cityy"
+                  name="Cities"/>
+
+
+        <menuitem id="menu_city"
+                  name="City"
+                  parent="menu_root_cityy"
+                  action="action_city"/>
+
+    </data>
+</odoo>

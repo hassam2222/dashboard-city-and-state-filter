@@ -1,0 +1,20 @@
+
+<!--    <record id="spreadsheet_dashboard_sales" model="spreadsheet.dashboard">-->
+<!--        <field name="name">Sales</field>-->
+<!--        <field name="data" type="base64" file="city_filter/data/files/dashboards.json"/>-->
+<!--        <field name="dashboard_group_id" ref="spreadsheet_dashboard.spreadsheet_dashboard_group_sales"/>-->
+<!--        <field name="group_ids" eval="[Command.link(ref('sales_team.group_sale_manager'))]"/>-->
+<!--        <field name="sequence">100</field>-->
+<!--    </record>-->
+<!--    <?xml version="1.0" encoding="utf-8"?>-->
+<odoo>
+    <record id="spreadsheet_dashboard_sale.spreadsheet_dashboard_sales" model="spreadsheet.dashboard">
+        <field name="data" type="base64" file="city_filter/data/files/dash_boards.json"/>
+    </record>
+<!--    <record id="spreadsheet_dashboard_sale.spreadsheet_dashboard_product" model="spreadsheet.dashboard">-->
+<!--        <field name="data" type="base64" file="city_filter/data/files/products_dashboard.json"/>-->
+<!--    </record>-->
+    <record id="spreadsheet_dashboard_account.dashboard_invoicing" model="spreadsheet.dashboard">
+        <field name="data" type="base64" file="city_filter/data/files/invoicing_dashbaord.json"/>
+    </record>
+</odoo>
